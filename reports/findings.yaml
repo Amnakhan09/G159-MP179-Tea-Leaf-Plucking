@@ -2,10 +2,8 @@
 # The marking tool reads this file. Write null only where the comment says so.
 # Use the exact column names and group values from your data files.
 
-group_id: "G159"          # your group id, e.g. "G042"
+group_id: "G159"
 problem_id: "MP179"
-
-
 
 
 data_issues:
@@ -24,6 +22,7 @@ data_issues:
     column: slope_deg
     value: 9999
     count: 39
+
   duplicate_rows:
     present: false
     count: null
@@ -60,13 +59,14 @@ monitoring:
     bush_age_yr: 0.0209
     hours_worked: 6.6122
 
-most_drifted_feature: hours_worked
+  most_drifted_feature: hours_worked
 
-mae_by_group:
-  Upper Garden: 16.2264
-  Lower Garden: 2.9200
-  River Side: 2.5319
-worst_served_group: 'Upper Garden'
-mae_v1_on_check: 5.345368424057614
-mae_v2_on_check: 3.4799199125801743
-decision: promote
+  mae_by_group:
+    Upper Garden: 16.2264
+    Lower Garden: 2.9200
+    River Side: 2.5319
+
+  worst_served_group: "Upper Garden"
+  mae_v1_on_check: 5.345368424057614
+  mae_v2_on_check: 3.4799199125801743
+  decision: promote
