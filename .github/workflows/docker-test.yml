@@ -12,3 +12,9 @@ jobs:
 
       - name: Build Docker image
         run: docker build -t mp179-api:1.0 .
+              - name: Start Docker container
+        run: docker run -d --name mp179-container -p 8000:8000 mp179-api:1.0
+
+      - name: Test health endpoint
+        run: |
+          curl --retry 10 --retry-connrefused --retry-delay 3 --fail http://localhost:8000/health
