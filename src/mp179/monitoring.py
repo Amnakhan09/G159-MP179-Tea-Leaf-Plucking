@@ -51,8 +51,8 @@ def main():
     )
 
     model = joblib.load(
-        PROJECT_ROOT / "models/model.joblib"
-    )
+    PROJECT_ROOT / "models/model_v1.joblib"
+)
 
     numeric_features = config["data"]["numeric_features"]
     categorical_features = config["data"]["categorical_features"]
@@ -86,9 +86,9 @@ def main():
             group["prediction"]
         )
 
-        group_mae[section] = float(section_mae)
+    group_mae[section] = float(section_mae)
 
-        print(f"{section}: {section_mae:.4f} kg")
+    print(f"{section}: {section_mae:.4f} kg")
 
     # Identify the section with the highest MAE
     worst_served = max(group_mae, key=group_mae.get)
