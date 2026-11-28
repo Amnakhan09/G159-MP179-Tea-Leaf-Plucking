@@ -63,12 +63,10 @@ monitoring:
   most_drifted_feature: hours_worked
 
   mae_by_group:
-    'Upper Garden': 16.2264
-    'Lower Garden': 2.9200
-    'River Side': 2.5319
-
+    Upper Garden: 11.6382
+    Lower Garden: 1.5039
+    River Side: 1.5757
   worst_served_group: 'Upper Garden'
-
-  mae_v1_on_check:  5.345368424057614
-  mae_v2_on_check: 3.4799919125801743
+  mae_v1_on_check: 5.345368424057614
+  mae_v2_on_check: 3.4799199125801743
   decision: promote
